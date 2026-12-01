@@ -143,7 +143,7 @@ async function comparar(contexto, pngA, pngB) {
 
     // lado a lado: original | sua versêo
     const lado = document.createElement('canvas'); lado.width = W * 2 + 16; lado.height = H;
-    const lx = lado.getContext('2d'); lx.fillStyle = '#FACC15'; lx.fillRect(0, 0, lado.width, H); lx.drawImage(A, 0, 0); lx.drawImage(B, W + 16, 0);
+    const lx = lado.getContext('2d'); lx.fillStyle = '#6C67BD'; lx.fillRect(0, 0, lado.width, H); lx.drawImage(A, 0, 0); lx.drawImage(B, W + 16, 0);
 
     return {
       largura: W, altura: H, alturaOriginal: A.height, alturaSua: B.height,

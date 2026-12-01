@@ -48,13 +48,13 @@ funda, e a construêÂ§êÂ£o fica com o agente que vocêÂª jêÂ¡ 
   rodar comandos). Confira depois com `conferir/funcoes.py`: a nota visual nêÂ£o prova que funciona.
 - **Quer entender COMO uma funêÂ§êÂ£o de um programa funciona por dentro** (um algoritmo, um formato
   de arquivo, um app instalado que êÂ© seu): REA. Guia testado:
-  [rea-engenharia-reversa](https://linnoff88-dev.github.io/
-- **Quer que o agente prove o que diz que entendeu:** [rea-com-provas](https://linnoff88-dev.github.io/
+  [rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
+- **Quer que o agente prove o que diz que entendeu:** [rea-com-provas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
   (conferidor em Python) e, para funêÂ§êÂµes da cêÂ³pia, o `conferir/funcoes.py` deste kit.
-- **Quer tudo local, sem nuvem e sem recusa do modelo:** [rea-sem-travas](https://linnoff88-dev.github.io/
+- **Quer tudo local, sem nuvem e sem recusa do modelo:** [rea-sem-travas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
   (harness dsh + modelo aberto no Ollama + REA). O Craft Anything usa servidores locais sêÂ³ para
   perguntas e anêÂ¡lise; para construir, ele precisa de um agente de cêÂ³digo instalado.
-- **Quer que o agente trabalhe numa caixa de verdade:** [caixa-do-agente](https://linnoff88-dev.github.io/
+- **Quer que o agente trabalhe numa caixa de verdade:** [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
   (Docker descartêÂ¡vel, sem rede e sem os seus `.env`). Vale para os dois, jêÂ¡ que nenhum êÂ© sandbox.
 - **Qualquer agente, qualquer ferramenta:** a etapa "Conferir" deste kit (`conferir/semelhanca.js`)
   nêÂ£o depende do Craft Anything nem do REA.

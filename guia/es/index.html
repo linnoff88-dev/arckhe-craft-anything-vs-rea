@@ -1,41 +1,42 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>craft-anything-vs-rea ê¢â¬â crea tu versiêÂ³n de una app y comprueba si funciona</title>
 <meta name="description" content="GuêÂ­a de Craft Anything (estudia una app, le pide a un agente que construya tu versiêÂ³n y la comprueba) comparado con REA, con una prueba real y un kit para comprobar similitudes y funciones con cualquier agente.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
-<meta property="og:image" content="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ambbg:rgba(250,204,21,.12); --warnbg:#1a1708; --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ambbg:rgba(250,204,21,.12); --warnbg:#1a1708; --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --ambbg:#FEF9C3; --warnbg:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --ambbg:#6C67BD; --warnbg:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light a:not(.btn):not(.ARCKHê):not(.pro):not(.brand):not(.sec){color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a:not(.btn):not(.ARCKHê):not(.pro):not(.brand):not(.sec){color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
   .mut{color:var(--mut)} .amb{color:var(--amb)}
@@ -55,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--ambbg)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1180px){nav .links a.sec.x{display:none}}
   @media(max-width:900px){nav .links a.sec{display:none}}
@@ -92,7 +93,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em;font-size:.88em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1.6fr 1fr;gap:18px}
@@ -100,7 +101,7 @@
   .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
   .ex figure img{width:100%;height:auto;display:block;background:#0f172a}
   .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
-  .warn{background:var(--warnbg);border:1px solid var(--line);border-left:4px solid #EAB308;border-radius:14px;padding:18px 22px;margin:22px 0}
+  .warn{background:var(--warnbg);border:1px solid var(--line);border-left:4px solid #6C67BD;border-radius:14px;padding:18px 22px;margin:22px 0}
   .warn h3{font-size:1.05rem;margin-bottom:.4em}
   .warn p,.warn li{margin:.3em 0}
   .warn ul{margin:.3em 0 0;padding-left:1.1em}
@@ -143,7 +144,7 @@
     <a class="sec" href="#conferir">Comprobar</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/craft-anything-vs-rea" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -156,10 +157,10 @@
       <p class="lead">Craft Anything estudia el original, le pide a un agente de IA que construya tu versiêÂ³n y comprueba si se parece. AquêÂ­ aprenderêÂ¡s a usarlo, verêÂ¡s la prueba que hicimos y te llevarêÂ¡s una guêÂ­a para comprobar el resultado con cualquier agente.</p>
       <div class="cta">
         <a class="btn" href="#instalar">Empezar la guêÂ­a</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/craft-anything-vs-rea" target="_blank" rel="noopener">Ver el kit en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea" target="_blank" rel="noopener">Ver el kit en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: Crea tu versiêÂ³n ê¢â¬â Craft Anything êâ REA: estudiar, construir y comprobar"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Crea tu versiêÂ³n ê¢â¬â Craft Anything êâ REA: estudiar, construir y comprobar"></figure>
   </div>
 </header>
 
@@ -179,7 +180,7 @@
   <span class="chip">QuêÂ© es</span>
   <h2>Estudiar, construir y comprobar en un solo lugar</h2>
   <p class="sub">La idea es antigua: en 2009, Markus Persson vio el juego Infiniminer e hizo su propia versiêÂ³n en aproximadamente una semana, sin el cêÂ³digo del original. Se convirtiêÂ³ en <a href="https://pt.wikipedia.org/wiki/Minecraft" target="_blank" rel="noopener">Minecraft</a>, y Microsoft comprêÂ³ Mojang por US$ 2,5 mil millones en 2014. Hoy un agente de IA hace el trabajo pesado; Craft Anything organiza ese trabajo.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner con las seis partes de la guêÂ­a: estudiar, construir, comprobar, sala limpia, prueba real y comparaciêÂ³n con REA" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner con las seis partes de la guêÂ­a: estudiar, construir, comprobar, sala limpia, prueba real y comparaciêÂ³n con REA" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸âÂ Estudia el original</h3><p>Toma capturas de pantalla, mide colores, fuentes y espacios, y lee el texto visible en tres tamaêÂ±os de pantalla: computadora portêÂ¡til, tableta y celular.</p></div>
     <div class="card"><h3>ê°Å¸âºÂ ê¯Â¸Â Un agente construye</h3><p>Ejecuta tu agente de cêÂ³digo (Claude Code es el primero compatible) y le pide una versiêÂ³n nueva, escrita desde cero, con tu nombre y tus colores.</p></div>
@@ -212,7 +213,7 @@
   </div>
   <div class="warn" role="note">
     <h3>ê¢Å¡Â ê¯Â¸Â La sala limpia no es un entorno aislado</h3>
-    <p>Es una regla sobre lo que Craft Anything ofrece y rechaza. El agente que ejecutas sigue actuando como têÂº, con tus permisos. En nuestra prueba, el agente constructor de Claude Code incluso leyêÂ³ la configuraciêÂ³n personal de la computadora. Para aislarlo de verdad, ejecêÂºtalo en una computadora o carpeta separada, sin contraseêÂ±as ni claves (consulta <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">caixa-do-agente</a>).</p>
+    <p>Es una regla sobre lo que Craft Anything ofrece y rechaza. El agente que ejecutas sigue actuando como têÂº, con tus permisos. En nuestra prueba, el agente constructor de Claude Code incluso leyêÂ³ la configuraciêÂ³n personal de la computadora. Para aislarlo de verdad, ejecêÂºtalo en una computadora o carpeta separada, sin contraseêÂ±as ni claves (consulta <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">caixa-do-agente</a>).</p>
   </div>
 </div></section>
 
@@ -314,7 +315,7 @@ layout, but use my own name and colors.</span></pre>
 <section id="rea"><div class="wrap">
   <span class="chip">ComparaciêÂ³n</span>
   <h2>Craft Anything êâ REA</h2>
-  <p class="sub">Datos comprobados el 10/11/2026 en el README de cada repositorio y en la API de GitHub. Detalles y fuentes en <a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/COMPARACAO.md" target="_blank" rel="noopener">COMPARACAO.md</a> (en portuguêÂ©s).</p>
+  <p class="sub">Datos comprobados el 10/11/2026 en el README de cada repositorio y en la API de GitHub. Detalles y fuentes en <a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/COMPARACAO.md" target="_blank" rel="noopener">COMPARACAO.md</a> (en portuguêÂ©s).</p>
   <div class="tbl"><table>
     <tr><th></th><th>Craft Anything</th><th>REA (Reverse Engineer Anything)</th></tr>
     <tr><td>QuêÂ© hace</td><td>Estudia, pide que construyan y comprueba, todo en una app</td><td>Le da herramientas a tu agente para estudiar programas; el agente explica con pruebas y puede escribir tu versiêÂ³n</td></tr>
@@ -370,7 +371,7 @@ layout, but use my own name and colors.</span></pre>
       <li>En el primer intento creêÂ³ una configuraciêÂ³n fuera de la carpeta de prueba.</li>
     </ul></div>
   </div>
-  <p class="mut" style="margin-top:16px">Resultados, comandos y detalles: <a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/TESTE-AQUI.md" target="_blank" rel="noopener">TESTE-AQUI.md</a> (en portuguêÂ©s).</p>
+  <p class="mut" style="margin-top:16px">Resultados, comandos y detalles: <a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/TESTE-AQUI.md" target="_blank" rel="noopener">TESTE-AQUI.md</a> (en portuguêÂ©s).</p>
 </div></section>
 
 <section id="conferir"><div class="wrap">
@@ -380,7 +381,7 @@ layout, but use my own name and colors.</span></pre>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit</h3>
-<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/craft-anything-vs-rea
+<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea
 <span class="k">cd</span> craft-anything-vs-rea
 <span class="k">npm install -g</span> playwright &amp;&amp; <span class="k">npx</span> playwright install chromium   <span class="c"># solo una vez</span></pre>
   </div></div>
@@ -407,11 +408,11 @@ layout, but use my own name and colors.</span></pre>
     <h3>Usa las solicitudes listas</h3>
     <p>Abre la solicitud, reemplaza lo que estêÂ¡ entre &lt; &gt; y pêÂ©gala en el chat del agente (o en el cuadro de solicitud de Craft Anything).</p>
     <div class="grid g3" style="margin-top:6px">
-      <div class="card"><h3><a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/pedidos/1-sala-limpa.md" target="_blank" rel="noopener">1 êÂ· Sala limpia</a></h3><p>Recrear solo con lo que ve un visitante.</p></div>
-      <div class="card"><h3><a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/pedidos/2-meta-de-semelhanca.md" target="_blank" rel="noopener">2 êÂ· Meta de similitud</a></h3><p>El agente se detiene solo cuando pasa la mediciêÂ³n.</p></div>
-      <div class="card"><h3><a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/pedidos/3-mudanca-de-marca.md" target="_blank" rel="noopener">3 êÂ· Cambio de marca</a></h3><p>Nombre, logo y color despuêÂ©s de que funcione.</p></div>
-      <div class="card"><h3><a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/pedidos/4-provas-de-funcao.md" target="_blank" rel="noopener">4 êÂ· Pruebas de funciones</a></h3><p>Cada funciêÂ³n con una prueba en el formato del verificador.</p></div>
-      <div class="card"><h3><a href="https://github.com/linnoff88-dev/craft-anything-vs-rea/blob/main/pedidos/5-teste-do-quadro-branco.md" target="_blank" rel="noopener">5 êÂ· Pizarra</a></h3><p>La prueba completa, con las 16 funciones.</p></div>
+      <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/pedidos/1-sala-limpa.md" target="_blank" rel="noopener">1 êÂ· Sala limpia</a></h3><p>Recrear solo con lo que ve un visitante.</p></div>
+      <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/pedidos/2-meta-de-semelhanca.md" target="_blank" rel="noopener">2 êÂ· Meta de similitud</a></h3><p>El agente se detiene solo cuando pasa la mediciêÂ³n.</p></div>
+      <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/pedidos/3-mudanca-de-marca.md" target="_blank" rel="noopener">3 êÂ· Cambio de marca</a></h3><p>Nombre, logo y color despuêÂ©s de que funcione.</p></div>
+      <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/pedidos/4-provas-de-funcao.md" target="_blank" rel="noopener">4 êÂ· Pruebas de funciones</a></h3><p>Cada funciêÂ³n con una prueba en el formato del verificador.</p></div>
+      <div class="card"><h3><a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea/blob/main/pedidos/5-teste-do-quadro-branco.md" target="_blank" rel="noopener">5 êÂ· Pizarra</a></h3><p>La prueba completa, con las 16 funciones.</p></div>
       <div class="card"><h3>Pruebas del kit</h3><p><code>bash tests/rodar.sh</code>: mêÂ¡s de 30 verificaciones, sin internet.</p></div>
     </div>
   </div></div>
@@ -422,12 +423,12 @@ layout, but use my own name and colors.</span></pre>
   <h2>La opciêÂ³n local</h2>
   <p class="sub">Craft Anything usa modelos locales solo para preguntas y anêÂ¡lisis; para construir, necesita un agente de cêÂ³digo instalado. Si quieres que todo se ejecute en tu computadora, sin depender de modelos en la nube, la opciêÂ³n que ya probamos es REA con un harness local y un modelo abierto en Ollama.</p>
   <div class="grid g3">
-    <div class="card"><h3>ê°Å¸ââ rea-sem-travas</h3><p>Harness dsh + modelo abierto en Ollama + REA, todo local. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
-    <div class="card"><h3>ê°Å¸Â§Â¾ rea-com-provas</h3><p>El agente debe demostrar lo que dice haber entendido; verificador en Python. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
-    <div class="card"><h3>ê°Å¸Â§Â­ rea-engenharia-reversa</h3><p>La guêÂ­a de REA con una prueba hecha desde cero. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
-    <div class="card"><h3>ê°Å¸âÂ¦ caixa-do-agente</h3><p>Ejecuta cualquier agente en un entorno Docker desechable, sin red ni tus archivos <code>.env</code>. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
-    <div class="card"><h3>ê°Å¸Å½Â¨ site-inspirado</h3><p>Un sitio con el estilo de tus referencias y una revisiêÂ³n para comprobar la pêÂ¡gina. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
-    <div class="card"><h3>ê°Å¸âË site-que-vende</h3><p>Mide los 5 patrones de un sitio que atrae clientes y te dice quêÂ© corregir. <a href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
+    <div class="card"><h3>ê°Å¸ââ rea-sem-travas</h3><p>Harness dsh + modelo abierto en Ollama + REA, todo local. <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
+    <div class="card"><h3>ê°Å¸Â§Â¾ rea-com-provas</h3><p>El agente debe demostrar lo que dice haber entendido; verificador en Python. <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
+    <div class="card"><h3>ê°Å¸Â§Â­ rea-engenharia-reversa</h3><p>La guêÂ­a de REA con una prueba hecha desde cero. <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
+    <div class="card"><h3>ê°Å¸âÂ¦ caixa-do-agente</h3><p>Ejecuta cualquier agente en un entorno Docker desechable, sin red ni tus archivos <code>.env</code>. <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
+    <div class="card"><h3>ê°Å¸Å½Â¨ site-inspirado</h3><p>Un sitio con el estilo de tus referencias y una revisiêÂ³n para comprobar la pêÂ¡gina. <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
+    <div class="card"><h3>ê°Å¸âË site-que-vende</h3><p>Mide los 5 patrones de un sitio que atrae clientes y te dice quêÂ© corregir. <a href="https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ target="_blank" rel="noopener">Abrir la guêÂ­a</a></p></div>
   </div>
   <div class="warn" role="note">
     <h3>Uso responsable</h3>
@@ -443,7 +444,7 @@ layout, but use my own name and colors.</span></pre>
   <div class="wrap">
     <div class="pill">Craft Anything 0.6.0</div><div class="pill">REA</div><div class="pill">Node.js + Playwright</div><div class="pill">Python 3</div><div class="pill">MIT</div>
     <p style="margin-top:18px">craft-anything-vs-rea êÂ· guêÂ­a y kit abiertos y gratuitos êÂ·
-      <a href="https://github.com/linnoff88-dev/craft-anything-vs-rea">linnoff88-dev/craft-anything-vs-rea</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea">linnoff88-dev/craft-anything-vs-rea</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

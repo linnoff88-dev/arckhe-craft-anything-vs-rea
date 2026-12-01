@@ -1,6 +1,6 @@
 # craft-anything-vs-rea
 
-[![Make your own version ê¢â¬â Craft Anything êâ REA](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Make your own version ê¢â¬â Craft Anything êâ REA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -14,7 +14,7 @@
 
 ## ê°Å¸ââ User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
 
 ## Whatê¢â¬â¢s included
 
@@ -31,7 +31,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/craft-anything-vs-rea && cd craft-anything-vs-rea
+git clone https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea && cd craft-anything-vs-rea
 npm install -g playwright && npx playwright install chromium   # one time only
 
 # 1) Does it look similar? (structure at all 3 widths; exit code 0 = passed)
@@ -70,12 +70,12 @@ Who does what: ê°Å¸Â§Â  you (or a session with Nei) êÂ· ê¢Å¡â�
 
 ## Related toolkits
 
-[rea-engenharia-reversa](https://linnoff88-dev.github.io/ êÂ·
-[rea-com-provas](https://linnoff88-dev.github.io/ êÂ·
-[rea-sem-travas](https://linnoff88-dev.github.io/ (all local: dsh + Ollama + REA) êÂ·
-[caixa-do-agente](https://linnoff88-dev.github.io/ êÂ·
-[site-inspirado](https://linnoff88-dev.github.io/ êÂ·
-[site-que-vende](https://linnoff88-dev.github.io/
+[rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ êÂ·
+[rea-com-provas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ êÂ·
+[rea-sem-travas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ (all local: dsh + Ollama + REA) êÂ·
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ êÂ·
+[site-inspirado](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/ êÂ·
+[site-que-vende](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/
 
 ## License
 
