@@ -1,6 +1,6 @@
 # craft-anything-vs-rea
 
-[![Faça a sua versão — Craft Anything × REA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/)
+[![Faça a sua versão — Craft Anything × REA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,14 +76,14 @@ Quem faz: 🧠 você (ou sessão com o Nei) · ⚙️ script · 🤖 agente de c
 
 ## Kits relacionados
 
-[rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
-[rea-com-provas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
-[rea-sem-travas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) (tudo local: dsh + Ollama + REA) ·
-[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
-[site-inspirado](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
-[site-que-vende](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/)
+[rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html) ·
+[rea-com-provas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html) ·
+[rea-sem-travas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html) (tudo local: dsh + Ollama + REA) ·
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html) ·
+[site-inspirado](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html) ·
+[site-que-vende](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html)
 
 ## Licença
 
 MIT. Craft Anything e REA são projetos de terceiros, com as licenças deles.
-Feito para a comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea).
+Feito para a comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/index.html).
