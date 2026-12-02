@@ -80,4 +80,4 @@ Who does what: ê°Å¸Â§Â  you (or a session with Nei) êÂ· ê¢Å¡â�
 ## License
 
 MIT. Craft Anything and REA are third-party projects with their own licenses.
-Made for the [ARCKHê AI](https://ARCKHê AI) community.
+Made for the [ARCKHÉ AI](https://ARCKHÉ AI) community.

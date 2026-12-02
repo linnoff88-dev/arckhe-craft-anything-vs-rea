@@ -1,11 +1,11 @@
 # CLAUDE.md ê¢â¬â craft-anything-vs-rea
 
-Kit + guia pêÂºblico (ARCKHê AI): Craft Anything comparado com o REA, teste real e a etapa
+Kit + guia pêÂºblico (ARCKHÉ AI): Craft Anything comparado com o REA, teste real e a etapa
 "Conferir" para qualquer agente.
 
 - Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>` (conferir `git config user.email` antes).
 - Guia em `guia/index.html` (PT, fonte) + `guia/en/` + `guia/es/`; README PT/EN/ES. Mudou o PT, retraduza
-  pelo `ARCKHê-traduz` e confira `<pre>` byte a byte igual (sêÂ³ comentêÂ¡rios traduzidos) e `../assets/`.
+  pelo `ARCKHÉ-traduz` e confira `<pre>` byte a byte igual (sêÂ³ comentêÂ¡rios traduzidos) e `../assets/`.
 - Antes de mexer no kit: `bash tests/rodar.sh` ê¢â â "TUDO OK". Os pedidos EN/ES têÂªm de usar o formato
   que o `funcoes.py` lêÂª (`- [x] F01 ê¢â¬Â¦ | proof:` / `prueba:`).
 - Projeto sem fonte: nêÂ£o citar o vêÂ­deo de origem (autor, canal, site, patrocinador). Os repositêÂ³rios

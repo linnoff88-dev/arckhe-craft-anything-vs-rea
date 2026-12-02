@@ -1,4 +1,4 @@
-# Craft Anything êâ REA êâ kits do ARCKHê
+# Craft Anything êâ REA êâ kits do ARCKHÉ
 
 Fatos conferidos em **10/11/2026**, sêÂ³ com fonte primêÂ¡ria: o README e os docs de cada repositêÂ³rio
 e a API do GitHub. Craft Anything lido no commit `55aa8d3` (10/11/2026) e na versêÂ£o 0.6.0 rodando
