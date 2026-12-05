@@ -1,6 +1,6 @@
 # craft-anything-vs-rea
 
-[![Haz tu versión — Craft Anything × REA](guia/assets/banner-es.jpg)](https://inematds.github.io/craft-anything-vs-rea/guia/es/)
+[![Haz tu versión — Craft Anything × REA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio + paso a paso): **https://inematds.github.io/craft-anything-vs-rea/guia/es/**
+Guía completa (página de inicio + paso a paso): **https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/es/**
 
 ## Qué hay aquí
 
@@ -70,12 +70,12 @@ Quién lo hace: 🧠 tú (o una sesión con Nei) · ⚙️ script · 🤖 agente
 
 ## Kits relacionados
 
-[rea-engenharia-reversa](https://inematds.github.io/rea-engenharia-reversa/guia/) ·
-[rea-com-provas](https://inematds.github.io/rea-com-provas/guia/) ·
-[rea-sem-travas](https://inematds.github.io/rea-sem-travas/guia/) (todo local: dsh + Ollama + REA) ·
-[caixa-do-agente](https://inematds.github.io/caixa-do-agente/guia/) ·
-[site-inspirado](https://inematds.github.io/site-inspirado/guia/) ·
-[site-que-vende](https://inematds.github.io/site-que-vende/guia/)
+[rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/) ·
+[rea-com-provas](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/) ·
+[rea-sem-travas](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/) (todo local: dsh + Ollama + REA) ·
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-caixa-do-agente/guia/) ·
+[site-inspirado](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/) ·
+[site-que-vende](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/)
 
 ## Licencia
 
