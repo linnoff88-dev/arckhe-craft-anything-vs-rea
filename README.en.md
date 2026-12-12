@@ -1,6 +1,6 @@
 # craft-anything-vs-rea
 
-[![Make your own version — Craft Anything × REA](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/en/)
+[![Make your own version — Craft Anything × REA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -31,7 +31,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 ## Quick start
 
 ```bash
-git clone https://github.com/inematds/craft-anything-vs-rea && cd craft-anything-vs-rea
+git clone https://github.com/linnoff88-dev/arckhe-craft-anything-vs-rea && cd craft-anything-vs-rea
 npm install -g playwright && npx playwright install chromium   # one time only
 
 # 1) Does it look similar? (structure at all 3 widths; exit code 0 = passed)
@@ -70,14 +70,14 @@ Who does what: 🧠 you (or a session with Nei) · ⚙️ script · 🤖 coding 
 
 ## Related toolkits
 
-[rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-rea-engenharia-reversa/guia/) ·
-[rea-com-provas](https://linnoff88-dev.github.io/arckhe-rea-com-provas/guia/) ·
-[rea-sem-travas](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/) (all local: dsh + Ollama + REA) ·
-[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-caixa-do-agente/guia/) ·
-[site-inspirado](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/) ·
-[site-que-vende](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/)
+[rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
+[rea-com-provas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
+[rea-sem-travas](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) (all local: dsh + Ollama + REA) ·
+[caixa-do-agente](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
+[site-inspirado](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/) ·
+[site-que-vende](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/guia/)
 
 ## License
 
 MIT. Craft Anything and REA are third-party projects with their own licenses.
-Made for the [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/) community.
+Made for the [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-craft-anything-vs-rea/) community.
